@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    background: #ffffff;
+    margin: 30px auto;
+    padding: 30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+header {
+    text-align: center;
+    border-bottom: 2px solid #333;
+    padding-bottom: 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header h2 {
+    margin: 5px 0;
+    font-size: 18px;
+    color: #555;
+}
+
+.contact a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+section {
+    margin-top: 25px;
+}
+
+section h3 {
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.skills {
+    display: flex;
+    gap: 40px;
+}
+
+.skills ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+h4 a {
+    text-decoration: none;
+    color: #000;
+}
+
+h4 a:hover {
+    color: #007bff;
+}
+
+p {
+    line-height: 1.6;
+}
